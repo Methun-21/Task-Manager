@@ -1,130 +1,85 @@
-# Task Flow ✨
+# Task Flow — Task Management App
 
-## Modern Task Management Application
+A sleek and intuitive task management web application built with **React**, **Vite**, **Tailwind CSS**, and **Shadcn UI** to organize daily tasks, filter progress, and stay focused — with persistent browser storage.
 
-Task Flow is a sleek and intuitive task management application designed to boost your productivity. It provides a clean interface for organizing your daily tasks, tracking your progress, and staying focused on what matters most. Built with modern web technologies, Task Flow offers a responsive and engaging user experience.
+![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Shadcn UI](https://img.shields.io/badge/UI-Shadcn%20%2F%20Radix-000000?style=flat-square)
+![ESLint](https://img.shields.io/badge/Lint-ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+
+---
 
 ## Features
 
--   **Task Creation:** Easily add new tasks with titles and descriptions.
--   **Task Management:** Mark tasks as complete, delete tasks, and edit existing tasks.
--   **Progress Tracking:** Visualize your progress with a dynamic progress circle and detailed statistics on completed and total tasks.
--   **Task Filtering:** View tasks filtered by "Today", "Completed", or "All Tasks".
--   **Persistent Storage:** Tasks are saved locally in your browser, so your data persists across sessions.
--   **Responsive Design:** Optimized for various screen sizes, from desktop to mobile.
--   **Modern UI:** Built with Shadcn UI and Tailwind CSS for a beautiful and accessible user interface.
+- **Task Creation & Editing:** Add tasks with titles and descriptions, edit details, mark complete, or delete.
+- **Progress Tracking:** Dynamic progress circle and summary statistics for completed vs. total tasks.
+- **Task Filtering:** Switch cleanly between **Today**, **Completed**, and **All Tasks**.
+- **Persistent Storage:** Saves tasks in browser `localStorage` so data persists across sessions.
+- **Responsive Design:** Accessible, mobile-friendly layout powered by **Shadcn UI** and **Tailwind CSS**.
 
-## Technologies Used
+---
 
--   **React:** A JavaScript library for building user interfaces.
--   **Vite:** A fast build tool that provides an instant development server.
--   **Tailwind CSS:** A utility-first CSS framework for rapidly building custom designs.
--   **Shadcn UI:** A collection of re-usable components built with Radix UI and Tailwind CSS.
--   **React Router DOM:** For declarative routing in React applications.
--   **React Query (TanStack Query):** For data fetching, caching, and state management.
--   **ESLint:** For identifying and reporting on patterns found in JavaScript code.
--   **Local Storage:** For client-side data persistence.
+## Tech Stack
+
+- **UI & Build:** React, Vite, Tailwind CSS, Shadcn UI (Radix UI), Lucide Icons
+- **Routing & State:** React Router DOM, TanStack Query
+- **Persistence & Quality:** Browser `localStorage`, ESLint
+
+---
 
 ## Getting Started
 
-Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
-
 ### Prerequisites
+- [Node.js](https://nodejs.org/) (LTS recommended) — or Yarn / Bun
 
-Make sure you have the following installed:
-
--   [Node.js](https://nodejs.org/en/) (LTS version recommended)
--   npm (comes with Node.js) or [Yarn](https://yarnpkg.com/) or [Bun](https://bun.sh/)
-
-### Installation
-
-1.  **Clone the repository:**
-    ```bash
-    git clone <repository-url>
-    cd achievigo-tasks
-    ```
-
-2.  **Install dependencies:**
-    ```bash
-    npm install
-    # or yarn install
-    # or bun install
-    ```
-
-### Running the Development Server
-
-To start the development server and view the application in your browser:
+### Installation & Run
 
 ```bash
+# 1. Clone the repository
+git clone https://github.com/Methun-21/Task-Manager.git
+cd Task-Manager
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server (http://localhost:5173)
 npm run dev
-# or yarn dev
-# or bun dev
-```
 
-The application will typically be available at `http://localhost:5173`.
-
-### Building for Production
-
-To build the application for production:
-
-```bash
+# 4. Lint and build for production
+npm run lint
 npm run build
-# or yarn build
-# or bun build
 ```
 
-This will create a `dist` directory with the production-ready files.
+---
 
 ## Project Structure
 
-```
-achievigo-tasks/
-├── public/                 # Static assets (e.g., logo.svg, robots.txt)
+```text
+Task-Manager/
+├── public/                 # Static assets
 ├── src/
-│   ├── App.jsx             # Main application component, sets up routing
-│   ├── main.jsx            # Entry point for the React application
+│   ├── App.jsx             # Root component & routing
+│   ├── main.jsx            # Entry point
 │   ├── index.css           # Global styles
-│   ├── pages/              # Top-level page components
+│   ├── pages/
 │   │   ├── Index.jsx       # Main dashboard page
-│   │   └── NotFound.jsx    # 404 error page
-│   ├── components/         # Reusable UI components
-│   │   ├── TaskManager.jsx # Core task management logic and UI
-│   │   ├── Navigation.jsx  # Navigation links/filters
-│   │   ├── AddTaskForm.jsx # Form for adding new tasks
-│   │   ├── TaskItem.jsx    # Individual task display
-│   │   ├── ProgressTracker.jsx # Displays task progress and statistics
-│   │   └── ui/             # Shadcn UI components
-│   ├── hooks/              # Custom React hooks
+│   │   └── NotFound.jsx    # 404 page
+│   ├── components/
+│   │   ├── TaskManager.jsx     # Core task state & UI
+│   │   ├── Navigation.jsx      # View filters
+│   │   ├── AddTaskForm.jsx     # Task creation form
+│   │   ├── TaskItem.jsx        # Individual task row
+│   │   ├── ProgressTracker.jsx # Progress circle & stats
+│   │   └── ui/                 # Shadcn UI primitives
+│   ├── hooks/              # Custom hooks
 │   └── lib/                # Utility functions
-├── .gitignore
-├── package.json            # Project dependencies and scripts
-├── tailwind.config.ts      # Tailwind CSS configuration
-├── vite.config.ts          # Vite build tool configuration
-└── ...other config files
+├── package.json
+├── tailwind.config.ts
+└── vite.config.ts
 ```
 
-## Usage
-
--   **Add Tasks:** Use the "Add Task" form to create new tasks.
--   **Filter Tasks:** Use the navigation buttons ("Today", "Completed", "All Tasks") to filter your task list.
--   **Mark Complete:** Click the checkbox next to a task to mark it as complete or incomplete.
--   **Edit/Delete:** Each task item provides options to edit its details or delete it.
--   **Progress Overview:** The sidebar displays your overall progress and task statistics.
-
-## Linting
-
-To run the linter and check for code quality issues:
-
-```bash
-npm run lint
-# or yarn lint
-# or bun lint
-```
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a pull request or open an issue.
+---
 
 ## License
 
-This project is licensed under the MIT License.
+Released under the MIT License. Built by **[Methunraj A](https://github.com/Methun-21)**.
