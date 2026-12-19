@@ -1,3 +1,13 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,60:3B1F7A,100:8B5CF6&height=190&section=header&text=Task%20Flow&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=Modern%20Task%20Management%20App%20%C2%B7%20React%2C%20Vite%20%26%20Shadcn%20UI&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Task Flow"/>
+
+</div>
+
+<div align="center">
+<a href="https://methun-21.github.io/Task-Manager/"><img src="https://img.shields.io/badge/Live_Demo-Launch_Task_Flow-00D4FF?style=for-the-badge&logo=githubpages&logoColor=05070D" alt="Live Demo"/></a>
+</div>
+
 # Task Flow — Task Management App
 
 A sleek and intuitive task management web application built with **React**, **Vite**, **Tailwind CSS**, and **Shadcn UI** to organize daily tasks, filter progress, and stay focused — with persistent browser storage.
